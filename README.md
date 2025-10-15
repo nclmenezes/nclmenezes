@@ -1,4 +1,4 @@
-## <Nicole_Menezes>
+## Nicole Menezes
 
 Estudante de Banco de Dados e Desenvolvedor de Software
 
